@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebSite</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: 'Times New Roman', Times, serif;
+            color: white;
+            background-color: rgb(243, 147, 121);
+        }
+
+        .logo img{
+            width: 70px;
+            height: 70px;
+            border-radius: 41px;
+            outline: 4px solid rgb(4, 4, 117);
+        }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            padding: 1em 3em;
+            align-items: center;
+        }
+        .items{
+            display: flex;
+            align-items: end;
+            gap: 10px;
+        }
+
+        .items a:link{
+            text-decoration: none;
+            color: white;
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+        .items a:hover{
+            color: darkred;
+        }
+        .shortinfo{
+            color: rgb(90, 0, 0);
+            font-size: 1em;
+            font-style: italic;
+        }
+
+        .heading{
+            font-size: 3em;
+            margin-bottom: 0.3em;
+        }
+
+        .subheading{
+            font-size: 1.2em;
+            text-align: justify;
+            color: rgb(1, 1, 57);
+            font-family: kanit;
+        }
+
+        .users{
+            display: flex;
+            align-items: center;
+            margin: 1em 0px;
+        }
+
+        .aluminis{
+            padding: 2vw;
+            background-color: #460046f2;
+            color: #ffffff;
+            margin-left: 100px;
+        }
+
+        .aluminis p{
+            font-family: Belanosima;
+            line-height: 2em;
+        }
+        button{
+            padding: 1vh;
+            width: 10vw;
+            background-color: rgb(163, 0, 79);
+            margin-left: 200px;
+        }
+
+        .other{
+            padding:2vh;
+
+        }
+
+        .logo{
+            padding: 2vh;
+        }
+
+        .container{
+            width: 90px;
+            margin: 2em auto;
+            padding: 0px 2em;
+        }
+        .row{
+            padding-right: 10px;
+            justify-content: center;
+            align-items: center;
+            margin-left: 100px;
+        }
+
+        MARQUEE{
+            background-color: rgb(142, 1, 1);
+            color: WHITE;
+            border: 2PX SOLID BLACK;
+            /* BOX-shadow:20PX 5PX  rgb(134, 0, 0); */
+            border-radius: 8px ;
+        
+        }
+    </style>
+
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>CSC</h1><img src="C:\Users\Student\Pictures\download (1).jfif" alt="this is an image">
+            </div>
+            <div class="items">
+                <a href="">Home</a>
+                <a href="">Services</a>
+                <a href="">Gallery</a>
+                <a href="">Support</a>
+                <a href="">Contact</a>
+            </div> <br>
+            <div class="other">
+                <button>Log In</button>
+            </div>
+        </nav>
+    </header>
+    <section>
+        <div class="cotainer">
+            <div class="row">
+                <p class="shortinfo">#India's Most Premium Training Institute</p>
+                <h2 class="heading">CSC Computer Education</h2>
+                <p class="subheadings">Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi saepe, amet sint sed doloribus iusto pariatur quo quidem, ipsam natus consequatur quibusdam necessitatibus distinctio aut iste excepturi deserunt. Quibusdam, suscipit.
+                Reprehenderit magnam dolore esse totam fugit eos ab unde pariatur, modi odio rem amet quod eius maiores perferendis ex. Sequi dolore ipsam fugiat voluptate rerum quos doloribus consectetur temporibus ex?
+                Ea et, vitae aspernatur est quidem qui magni minima dolor voluptas! Distinctio quam, magnam asperiores laborum excepturi, a dolorum dignissimos neque accusantium tempora reprehenderit debitis. Cupiditate numquam dolor odit dignissimos.
+                Beatae deserunt culpa, optio nam vitae voluptatibus quod a, assumenda magni ipsum corrupti maxime repudiandae debitis necessitatibus corporis voluptate repellendus quo. Dolor iusto corporis quae possimus quod? Ut, in ea?
+                Eum provident cupiditate sed placeat consequuntur sint laboriosam dolorum perspiciatis molestiae aut, repellat dolor? Suscipit error atque quos ducimus necessitatibus magni explicabo corrupti minus iste commodi animi, aliquid officiis? Accusamus!
+                A et corporis, rerum delectus dolor hic voluptate libero nam quod ipsam reprehenderit vel itaque aperiam aliquam laboriosam ea pariatur tempore accusantium magnam aliquid laborum fugiat magni! Quidem, non laudantium.</p>
+            </div>
+
+        <div class="aluminis">
+            <p>Trained Over 40 Lakh Students</p>
+            <p>ISO Certified Institution</p>
+            <p>Well Structured Course Materials</p>
+            <p>Project Based Training</p>
+        </div>
+        <button class="readmore">Read More</button><br><br>
+    </div>
+        <marquee behavior="scrool" direction="left">CSC COMPUTER EDUCATION PALLAVARAM,CHENNAI </marquee>
+        </div>
+    </section>
+</body>
+</html>
